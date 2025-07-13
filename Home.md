@@ -1,1 +1,1 @@
-Welcome to the JC2MP-KoastFreeroam wiki!
+Добро пожаловать на вики по Koast Freeroam (JC2:MP)!
